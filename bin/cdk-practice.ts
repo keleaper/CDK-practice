@@ -1,8 +1,11 @@
 #!/usr/bin/env node
+
+// bin directory is the entry point of the application
+// it defines the app and one or more stacks
 import * as cdk from 'aws-cdk-lib';
 import { CdkPracticeStack } from '../lib/cdk-practice-stack';
 
-const app = new cdk.App();
+const app = new cdk.App(); // creates a new CDK application
 new CdkPracticeStack(app, 'CdkPracticeStack', {
   /* If you don't specify 'env', this stack will be environment-agnostic.
    * Account/Region-dependent features and context lookups will not work,
